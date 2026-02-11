@@ -1,0 +1,61 @@
+.table-container {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #f1f5f9;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  font-weight: 600;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table-actions button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 5px;
+}
+
+.btn-approve {
+  background-color: #27ae60;
+  color: #fff;
+}
+
+.btn-reject {
+  background-color: #eb5757;
+  color: #fff;
+}
+
+.btn-edit {
+  background-color: #2f80ed;
+  color: #fff;
+}
+
+.btn-delete {
+  background-color: #9b51e0;
+  color: #fff;
+}
